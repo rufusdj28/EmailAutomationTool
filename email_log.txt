@@ -1,0 +1,5 @@
+[2026-06-10 13:00:13.947692] SUCCESS: Email sent to rufusdj2008@gmail.com
+[2026-06-11 21:12:30.849231] SUCCESS: Email sent to jonathanjoseph25@karunya.edu.in
+[2026-06-11 21:12:34.875960] SUCCESS: Email sent to kevinronith2008@gmail.com
+[2026-06-11 21:12:39.026801] SUCCESS: Email sent to boddurufus@karunya.edu.in
+[2026-06-11 21:14:43.587861] SUCCESS: Email sent to jonathanjoseph25@karunya.edu.in
